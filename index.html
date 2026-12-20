@@ -216,6 +216,10 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 footer{background:var(--indigo);color:var(--on-indigo-muted);font-size:14px}
 footer .wrap{padding-top:26px;padding-bottom:26px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
 footer a{color:#fff}
+/* hero heading refresh */
+.hero h1{font-size:clamp(36px,5.4vw,72px);font-weight:700;letter-spacing:-.02em;line-height:1.04;max-width:none;text-wrap:balance}
+.hero h1 .accent{color:#FF5C93}
+.hero .float.f2{right:14px}
 </style>
 </head>
 <body>
@@ -239,7 +243,7 @@ footer a{color:#fff}
 <div class="wrap hero-grid">
 <div>
 <span class="role"><span class="dot" aria-hidden="true"></span>Marketing Manager at Thakral Enterprise</span>
-<h1>From positioning to pipeline.</h1>
+<h1>From positioning <span class="accent">to pipeline.</span></h1>
 <p class="lead">I build brand and go-to-market strategy, then run the marketing that turns it into leads. Trusted by DJI, Plaud and BOOX, a 30-year NYC education brand, a Canadian mortgage firm and a NYSE-listed enterprise.</p>
 <div class="ctas">
 <a class="btn btn-pink" href="#contact">Book a free strategy call</a>
